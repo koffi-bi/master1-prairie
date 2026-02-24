@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nene Regis Yoh Bi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, white, rgb(3, 60, 248), white);
+            transition: background 0.3s, color 0.3s;
+        }
+
+        button{
+            margin-left: 45%;
+            margin-top: 30px;
+            padding: 15px 16px;
+            border-radius: 20px;
+            border: 2px solid white;
+            cursor: pointer;
+            background: transparent;
+            color:white;
+            transition: 0.5s ease;
+            font-size: 15px;
+        }
+        button:hover{
+            background: white;
+            color: black;
+            border: 2px solid black;
+        }
+
+        .nous{
+            margin: 60px 20px;
+            gap: 80px;
+            display: flex;
+            background-color: none;
+        }
+        .JL{
+            background-color: transparent;
+            color: black;
+            border-radius: 30px;
+            border: 2px solid black;
+            padding: 20px;
+            padding-bottom: 80px;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+        .JL:hover{
+            background: white;
+            color: black;
+            border: 2px solid white;
+        }
+        .NR{
+            background-color: transparent;
+            color: white;
+            border-radius: 30px;
+            border: 2px solid white;
+            padding: 20px;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+        .NR:hover{
+            background: black;
+            color: white;
+            border: 2px solid black;
+        }
+        .KM{
+            background-color: transparent;
+            color: black;
+            border-radius: 30px;
+            border: 2px solid black;
+            padding: 20px;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+        .KM:hover{
+            background: white;
+            color: black;
+            border: 2px solid white;
+        }
+
+        footer{
+            text-align: center;
+            color: #94A3B8;
+            padding: 30px;
+            font-size: 14px;
+            margin-top: 260px;
+        }
+
+        /* MODE INVERSE */
+        body.inverse {
+            background: linear-gradient(to right, rgb(3, 60, 248), white, rgb(3, 60, 248));
+        }
+
+        body.inverse button{
+            margin-left: 45%;
+            margin-top: 30px;
+            padding: 15px 16px;
+            border-radius: 20px;
+            border: 2px solid black;
+            cursor: pointer;
+            background: transparent;
+            color: black;
+            transition: 0.5s ease;
+            font-size: 15px;
+        }
+        body.inverse button:hover{
+            background: black;
+            color: white;
+            border: 2px solid white;
+        }
+
+        body.inverse .nous{
+            margin: 60px 20px;
+            gap: 80px;
+            display: flex;
+            background-color: none;
+        }
+
+        body.inverse .JL{
+            background-color: transparent;
+            color: white;
+            border-radius: 30px;
+            border: 2px solid white;
+            padding: 20px;
+            padding-bottom: 80px;
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+        body.inverse .JL:hover{
+            background: black;
+            color: white;
+            border: 2px solid black;
+        }
+        body.inverse .NR{
+            background-color: transparent;
+            color: black;
+            border-radius: 30px;
+            border: 2px solid black;
+            padding: 20px;
+            transition: 0.5s ease;
+        }
+        body.inverse .NR:hover{
+            background: white;
+            color: black;
+            border: 2px solid white;
+        }
+        body.inverse .KM{
+            background-color: transparent;
+            color: white;
+            border-radius: 30px;
+            border: 2px solid white;
+            padding: 20px;
+            transition: 0.5s ease;
+        }
+        body.inverse .KM:hover{
+            background: black;
+            color: white;
+            border: 2px solid black;
+        }
+
+        body.inverse footer{
+            text-align: center;
+            color: rgb(28, 28, 28);
+            padding: 30px;
+            font-size: 14px;
+        } 
+    </style>
+</head>
+
+<body>
+    <button id="toggleInverse">Mode inverse</button>
+
+    <!-- NOUS -->
+    <div class="nous">
+        <div class="JL">
+            <h1>Bonjour, je suis <br> JEAN LIN WILFRIED KOFFI</h1>
+            <p>Étudiant en informatique • Développement web & jeux</p>
+        </div>
+        <div class="NR">
+            <h1>Bonjour, je suis <br> NENE REGIS YOH BI</h1>
+            <p>Étudiant en informatique • Développement web & applications</p>
+        </div>
+        <div class="KM">
+            <h1>Bonjour, je suis <br> KARAMOKO MAMADOU</h1>
+            <p>Étudiant en informatique • Développement web & jeux</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 – Jean Lin Wilfried Koffi
+        © 2026 – Nene Regis Yoh Bi
+        © 2026 – Karamoko Mamadou
+    </footer>
+
+    <script>
+        const btn = document.getElementById("toggleInverse");
+
+        btn.addEventListener("click", () => {
+            document.body.classList.toggle("inverse");
+
+            if (document.body.classList.contains("inverse")) {
+                btn.textContent = "Mode normal";
+            } else {
+                btn.textContent = "Mode inverse"; 
+            }
+        });
+    </script>
+
+</body>
+</html>
